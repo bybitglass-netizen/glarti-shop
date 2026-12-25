@@ -1,0 +1,1 @@
+# glarti-shop
